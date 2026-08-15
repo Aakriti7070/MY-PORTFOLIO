@@ -44,7 +44,7 @@
             </nav>
 
             <div class="hidden md:block">
-                <a href="CV.1.pdf" target="_blank" class="bg-brand-yellow hover:bg-brand-yellowHover text-black font-semibold px-5 py-2.5 rounded-md text-sm transition-all flex items-center gap-2 shadow-lg shadow-brand-yellow/10">
+                <a href="CV-Aakriti Ghimire.pdf" target="_blank" class="bg-brand-yellow hover:bg-brand-yellowHover text-black font-semibold px-5 py-2.5 rounded-md text-sm transition-all flex items-center gap-2 shadow-lg shadow-brand-yellow/10">
                     <i class="fa-solid fa-download"></i> Resume
                 </a>
             </div>
@@ -55,10 +55,10 @@
         <div id="mobile-menu" class="hidden md:hidden bg-brand-card border-b border-brand-border px-6 py-4 space-y-4">
             <a href="index.html" class="block text-sm font-medium hover:text-brand-yellow">HOME</a>
             <a href="about.html" class="block text-sm font-medium hover:text-brand-yellow">ABOUT ME</a>
-            <a href="projects.html" class="block text-sm font-medium hover:text-brand-yellow">PROJECTS</a>
+            <a href="projects.html" class="block text-sm font-medium text-brand-yellow">PROJECTS</a>
             <a href="experience.html" class="block text-sm font-medium hover:text-brand-yellow">EXPERIENCE</a>
             <a href="contact.html" class="block text-sm font-medium hover:text-brand-yellow">CONTACT</a>
-            <a href="CV.1.pdf" target="_blank" class="inline-flex items-center justify-center w-full bg-brand-yellow text-black font-semibold px-4 py-2.5 rounded-md text-sm gap-2">
+            <a href="CV-Aakriti Ghimire.pdf" target="_blank" class="inline-flex items-center justify-center w-full bg-brand-yellow text-black font-semibold px-4 py-2.5 rounded-md text-sm gap-2">
                 <i class="fa-solid fa-download"></i> Resume
             </a>
         </div>
@@ -72,80 +72,127 @@
                     <div class="w-8 h-[2px] bg-brand-yellow"></div> Portfolio
                 </div>
                 <h2 class="text-4xl sm:text-5xl font-extrabold tracking-tight">Featured <span class="text-brand-yellow">Projects</span></h2>
-                <p class="text-gray-400 max-w-xl text-base">A selection of my technical work demonstrating automation proficiency, performance profiling, and security auditing.</p>
+                <p class="text-gray-400 max-w-xl text-base">A selection of my technical work demonstrating test automation frameworks, CI/CD pipeline integration, API validation, and security testing.</p>
             </div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
                 
+                <!-- Project 01: Hybrid UI & API Automation Framework -->
+                <div class="bg-brand-card border border-brand-yellow/40 rounded-2xl p-8 space-y-6 flex flex-col justify-between hover:border-brand-yellow transition-all group relative overflow-hidden shadow-lg shadow-brand-yellow/5">
+                    <div class="absolute -right-10 -bottom-10 text-brand-yellow/10 text-9xl font-black pointer-events-none">01</div>
+                    <div class="space-y-4 relative z-10">
+                        <div class="flex justify-between items-start">
+                            <div class="w-12 h-12 rounded-xl bg-brand-yellow/10 border border-brand-yellow/30 flex items-center justify-center text-brand-yellow text-xl">
+                                <i class="fa-solid fa-cloud-arrow-up"></i>
+                            </div>
+                            <div class="flex gap-3 text-gray-400">
+                                <a href="https://github.com/Aakriti7070/qa-automation-framework" target="_blank" class="hover:text-brand-yellow transition-colors" title="View Source Code">
+                                    <i class="fa-brands fa-github text-xl"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div>
+                            <span class="text-[10px] font-bold bg-brand-yellow/20 text-brand-yellow px-2 py-0.5 rounded border border-brand-yellow/40">LATEST FEATURED</span>
+                            <h3 class="text-xl font-bold text-white group-hover:text-brand-yellow transition-colors mt-2">Hybrid UI & API Automation Framework with CI/CD</h3>
+                            <p class="text-brand-yellow text-xs font-semibold tracking-wider uppercase mt-1">Full-Stack Test Architecture</p>
+                        </div>
+
+                        <p class="text-gray-300 text-sm leading-relaxed">
+                            Engineered an end-to-end automated testing framework with Python, Selenium WebDriver, and Pytest utilizing the Page Object Model (POM) pattern. Integrated cloud CI/CD execution via GitHub Actions.
+                        </p>
+
+                        <ul class="space-y-2 text-xs text-gray-400 list-disc list-inside">
+                            <li>Automated UI user journeys (Auth, cart workflows).</li>
+                            <li>REST API status & schema assertion via Requests.</li>
+                            <li>Automated headless GitHub Actions pipeline with HTML reports.</li>
+                        </ul>
+                    </div>
+
+                    <div class="flex flex-wrap gap-1.5 pt-4 border-t border-brand-border relative z-10">
+                        <span class="text-[11px] font-medium bg-brand-dark px-2.5 py-1 rounded-md text-brand-yellow border border-brand-yellow/30">Python</span>
+                        <span class="text-[11px] font-medium bg-brand-dark px-2.5 py-1 rounded-md text-brand-yellow border border-brand-yellow/30">Selenium</span>
+                        <span class="text-[11px] font-medium bg-brand-dark px-2.5 py-1 rounded-md text-brand-yellow border border-brand-yellow/30">Pytest</span>
+                        <span class="text-[11px] font-medium bg-brand-dark px-2.5 py-1 rounded-md text-brand-yellow border border-brand-yellow/30">Requests</span>
+                        <span class="text-[11px] font-medium bg-brand-dark px-2.5 py-1 rounded-md text-brand-yellow border border-brand-yellow/30">GitHub Actions</span>
+                    </div>
+                </div>
+
+                <!-- Project 02: Web Automation & Performance -->
                 <div class="bg-brand-card border border-brand-border rounded-2xl p-8 space-y-6 flex flex-col justify-between hover:border-brand-yellow/50 transition-all group relative overflow-hidden">
-                    <div class="absolute -right-10 -bottom-10 text-brand-yellow/5 text-9xl font-black pointer-events-none">01</div>
+                    <div class="absolute -right-10 -bottom-10 text-brand-yellow/5 text-9xl font-black pointer-events-none">02</div>
                     <div class="space-y-4 relative z-10">
                         <div class="flex justify-between items-start">
                             <div class="w-12 h-12 rounded-xl bg-brand-yellow/10 border border-brand-yellow/30 flex items-center justify-center text-brand-yellow text-xl">
                                 <i class="fa-solid fa-bolt"></i>
                             </div>
                             <div class="flex gap-3 text-gray-400">
-                                <a href="https://github.com/Aakriti7070" target="_blank" class="hover:text-brand-yellow transition-colors"><i class="fa-brands fa-github text-lg"></i></a>
+                                <a href="https://github.com/Aakriti7070" target="_blank" class="hover:text-brand-yellow transition-colors" title="View Profile">
+                                    <i class="fa-brands fa-github text-xl"></i>
+                                </a>
                             </div>
                         </div>
 
                         <div>
-                            <h3 class="text-2xl font-bold text-white group-hover:text-brand-yellow transition-colors">Web Automation & Performance Testing Framework</h3>
-                            <p class="text-brand-yellow text-xs font-semibold tracking-wider uppercase mt-1">DeMoBlaze E-commerce Platform</p>
+                            <h3 class="text-xl font-bold text-white group-hover:text-brand-yellow transition-colors mt-2">Web Automation & Performance Testing Framework</h3>
+                            <p class="text-brand-yellow text-xs font-semibold tracking-wider uppercase mt-1">DemoBlaze Platform</p>
                         </div>
 
                         <p class="text-gray-300 text-sm leading-relaxed">
-                            Developed a comprehensive end-to-end automation framework utilizing Python, Selenium WebDriver, and the Page Object Model (POM) design pattern. Implemented robust performance testing suites using Apache JMeter.
+                            Developed a comprehensive end-to-end automation framework utilizing Python, Selenium WebDriver, and POM. Executed performance load testing using Apache JMeter.
                         </p>
 
-                        <ul class="space-y-2 text-sm text-gray-400 list-disc list-inside">
-                            <li>Automated functional & regression suites (Auth, Search, Checkout).</li>
-                            <li>Executed JMeter load & stability profiling under traffic stress.</li>
-                            <li>Managed complete defect tracking lifecycle.</li>
+                        <ul class="space-y-2 text-xs text-gray-400 list-disc list-inside">
+                            <li>Automated 45+ functional & regression test scenarios.</li>
+                            <li>JMeter load profiling under 100 concurrent users.</li>
+                            <li>Full defect tracking lifecycle in Jira.</li>
                         </ul>
                     </div>
 
-                    <div class="flex flex-wrap gap-2 pt-4 border-t border-brand-border relative z-10">
-                        <span class="text-xs font-medium bg-brand-dark px-3 py-1 rounded-md text-brand-yellow border border-brand-yellow/30">Python</span>
-                        <span class="text-xs font-medium bg-brand-dark px-3 py-1 rounded-md text-brand-yellow border border-brand-yellow/30">Selenium WebDriver</span>
-                        <span class="text-xs font-medium bg-brand-dark px-3 py-1 rounded-md text-brand-yellow border border-brand-yellow/30">POM</span>
-                        <span class="text-xs font-medium bg-brand-dark px-3 py-1 rounded-md text-brand-yellow border border-brand-yellow/30">Apache JMeter</span>
+                    <div class="flex flex-wrap gap-1.5 pt-4 border-t border-brand-border relative z-10">
+                        <span class="text-[11px] font-medium bg-brand-dark px-2.5 py-1 rounded-md text-brand-yellow border border-brand-yellow/30">Python</span>
+                        <span class="text-[11px] font-medium bg-brand-dark px-2.5 py-1 rounded-md text-brand-yellow border border-brand-yellow/30">Selenium</span>
+                        <span class="text-[11px] font-medium bg-brand-dark px-2.5 py-1 rounded-md text-brand-yellow border border-brand-yellow/30">POM</span>
+                        <span class="text-[11px] font-medium bg-brand-dark px-2.5 py-1 rounded-md text-brand-yellow border border-brand-yellow/30">Apache JMeter</span>
                     </div>
                 </div>
 
+                <!-- Project 03: Security Assessment -->
                 <div class="bg-brand-card border border-brand-border rounded-2xl p-8 space-y-6 flex flex-col justify-between hover:border-brand-yellow/50 transition-all group relative overflow-hidden">
-                    <div class="absolute -right-10 -bottom-10 text-brand-yellow/5 text-9xl font-black pointer-events-none">02</div>
+                    <div class="absolute -right-10 -bottom-10 text-brand-yellow/5 text-9xl font-black pointer-events-none">03</div>
                     <div class="space-y-4 relative z-10">
                         <div class="flex justify-between items-start">
                             <div class="w-12 h-12 rounded-xl bg-brand-yellow/10 border border-brand-yellow/30 flex items-center justify-center text-brand-yellow text-xl">
                                 <i class="fa-solid fa-shield-halved"></i>
                             </div>
                             <div class="flex gap-3 text-gray-400">
-                                <a href="https://github.com/Aakriti7070" target="_blank" class="hover:text-brand-yellow transition-colors"><i class="fa-brands fa-github text-lg"></i></a>
+                                <a href="https://github.com/Aakriti7070" target="_blank" class="hover:text-brand-yellow transition-colors" title="View Profile">
+                                    <i class="fa-brands fa-github text-xl"></i>
+                                </a>
                             </div>
                         </div>
 
                         <div>
-                            <h3 class="text-2xl font-bold text-white group-hover:text-brand-yellow transition-colors">E-Commerce Web App Security Assessment</h3>
-                            <p class="text-brand-yellow text-xs font-semibold tracking-wider uppercase mt-1">Vulnerability Identification & Remediation</p>
+                            <h3 class="text-xl font-bold text-white group-hover:text-brand-yellow transition-colors mt-2">E-Commerce Security Assessment</h3>
+                            <p class="text-brand-yellow text-xs font-semibold tracking-wider uppercase mt-1">Vulnerability Auditing</p>
                         </div>
 
                         <p class="text-gray-300 text-sm leading-relaxed">
-                            Conducted an exhaustive OWASP-based security evaluation focusing on critical vulnerabilities. Successfully identified and documented exploits including SQL Injection, Insecure Direct Object References (IDOR), and business logic flaws.
+                            Conducted an OWASP-based security evaluation focusing on critical vulnerabilities. Successfully identified, documented, and provided fixes for SQLi and IDOR flaws.
                         </p>
 
-                        <ul class="space-y-2 text-sm text-gray-400 list-disc list-inside">
+                        <ul class="space-y-2 text-xs text-gray-400 list-disc list-inside">
                             <li>OWASP Top 10 vulnerability assessment and auditing.</li>
                             <li>Simulated exploit testing for SQLi and IDOR flaws.</li>
-                            <li>Authored security reports with actionable remediation steps.</li>
+                            <li>Authored security reports with actionable remediation.</li>
                         </ul>
                     </div>
 
-                    <div class="flex flex-wrap gap-2 pt-4 border-t border-brand-border relative z-10">
-                        <span class="text-xs font-medium bg-brand-dark px-3 py-1 rounded-md text-brand-yellow border border-brand-yellow/30">OWASP Top 10</span>
-                        <span class="text-xs font-medium bg-brand-dark px-3 py-1 rounded-md text-brand-yellow border border-brand-yellow/30">SQLi</span>
-                        <span class="text-xs font-medium bg-brand-dark px-3 py-1 rounded-md text-brand-yellow border border-brand-yellow/30">IDOR</span>
-                        <span class="text-xs font-medium bg-brand-dark px-3 py-1 rounded-md text-brand-yellow border border-brand-yellow/30">Burp Suite</span>
+                    <div class="flex flex-wrap gap-1.5 pt-4 border-t border-brand-border relative z-10">
+                        <span class="text-[11px] font-medium bg-brand-dark px-2.5 py-1 rounded-md text-brand-yellow border border-brand-yellow/30">OWASP Top 10</span>
+                        <span class="text-[11px] font-medium bg-brand-dark px-2.5 py-1 rounded-md text-brand-yellow border border-brand-yellow/30">SQLi</span>
+                        <span class="text-[11px] font-medium bg-brand-dark px-2.5 py-1 rounded-md text-brand-yellow border border-brand-yellow/30">IDOR</span>
+                        <span class="text-[11px] font-medium bg-brand-dark px-2.5 py-1 rounded-md text-brand-yellow border border-brand-yellow/30">Burp Suite</span>
                     </div>
                 </div>
 
@@ -155,7 +202,7 @@
     </main>
 
     <footer class="py-8 bg-brand-dark border-t border-brand-border text-center text-xs text-gray-500">
-        © 2026 Aakriti Ghimire. Engineered with intention.
+        © 2026 Aakriti Ghimire. 
     </footer>
 
     <script>
